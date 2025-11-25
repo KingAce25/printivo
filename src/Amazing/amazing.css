@@ -1,0 +1,31 @@
+.amazing
+{
+    padding: 5.5rem;
+    gap: 1rem;
+    background-color: #F7F6F4;
+}
+
+.amazing > h3
+{
+    font-size: 30px;
+    color: rgb(56, 74, 98);
+    font-weight: 400;
+    font-family: 'DM Serif Display', serif;
+}
+
+.noticed-company
+{
+    display: flex;
+    flex-wrap: wrap;
+    align-items: center;
+    justify-content: space-between;
+    gap: 2rem;
+    padding-top: 2rem;
+}
+
+@media screen and (max-width:768px) {
+    .amazing
+    {
+        padding: 5.5rem 3rem;
+    }
+}

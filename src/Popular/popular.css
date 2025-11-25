@@ -1,0 +1,161 @@
+.popular
+{
+    padding: 4rem 5.5rem;
+}
+
+.popular-header
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.popular-header > h3
+{
+    font-family: "DM Serif Display", serif;
+    font-size: 34px;
+    font-weight: 400;
+    color: rgb(56, 74, 98);
+    padding-bottom: 1.5rem;
+}
+
+.popular-header > span
+{
+    font-size: 16px;
+    color: rgb(215, 127, 129);
+    font-family: "SF Pro", sans-serif;
+    font-weight: 600;
+}
+
+.popular-card
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-between;
+}
+
+.popular-center
+{
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+    padding-top: 6rem;
+}
+
+.popular-center__text
+{
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+}
+
+.popular-center__text > h3
+{
+    font-weight: 400;
+    font-size: 34px;
+    color: rgb(56, 74, 98);
+    font-family: 'DM Serif Display';    
+}
+
+.popular-center__text > span
+{
+    font-size: 16px;
+    color: rgb(215, 127, 129);
+    font-family: "SF Pro", sans-serif;
+    font-weight: 600;
+}
+
+.popular-center__cards
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+}
+
+.popular-footer
+{
+    display: flex;
+    flex-direction: column;
+    padding-top: 7rem;
+    gap: 2rem;
+}
+
+.popular-footer__text
+{
+    display: flex;
+    flex-direction: column;
+    gap: 1rem;
+    padding-bottom: 1rem;
+}
+
+.popular-footer__text > h3
+{
+    font-family: "DM Serif Display", serif;
+    font-size: 32px;
+    font-weight: 400;
+    color: rgb(56, 74, 98);
+}
+
+.popular-footer__text > p
+{
+    color: rgb(80, 102, 131);
+    font-weight: 600;
+    font-family: "SF Pro", sans-serif;
+    font-size: 20px;
+    width: 70vw;
+}
+
+.popular-footer__image
+{
+    width: 100%;
+}
+
+@media screen and (max-width:768px) {
+    .popular-footer__image > img
+    {
+        width: 100%;
+    }
+
+    .popular-footer__text > p
+    {
+        font-size: 12px;
+    }
+
+
+    .popular-footer__text > h3
+    {
+        font-size: 28px;
+    }
+
+    .popular
+    {
+        padding: 4rem 3rem;
+    }
+
+    .popular-center__text > h3
+    {
+        font-size: 20px;
+    }
+
+    .popular-card, .popular-center__cards
+    {
+        align-items: center;
+        justify-content: center;
+        margin: auto;
+    }
+    .popular-header > h3
+    {
+        font-size: 20px;
+    }
+
+    .popular-header > span
+    {
+        font-size: 12px;
+    }
+
+    .popular-center__text > span
+    {
+        font-size: 12px;
+    }
+}

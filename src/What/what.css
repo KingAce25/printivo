@@ -1,0 +1,34 @@
+.what
+{
+    display: flex;
+    flex-wrap: wrap;
+    flex-direction: column;
+    gap: 2rem;
+    padding: 5.5rem 5.5rem 4rem 5.5rem;
+    background-color: #EDF6FD;
+    /* justify-content: space-between; */
+}
+
+.what > h3
+{
+    font-size: 30px;
+    color: rgb(56, 74, 98);
+    font-weight: 400;
+    font-family: 'DM Serif Display', serif;
+}
+
+.what-cards
+{
+    display: flex;
+    flex-wrap: wrap;
+    gap: 2rem;
+    justify-content: space-between;
+}
+
+@media screen and (max-width:768px)
+{
+    .what
+    {
+        padding: 4rem 3rem;
+    }
+}
